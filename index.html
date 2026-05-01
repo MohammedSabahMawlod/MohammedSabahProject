@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Gaming</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- This Website is made using antigravity with gemini 3 pro -->
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="highlight">Nexus</span>Gaming
+        </div>
+        <nav class="nav-links" id="nav-links">
+            <button class="nav-btn active" data-target="home">Home</button>
+            <button class="nav-btn" data-target="products">Products</button>
+            <button class="nav-btn" data-target="login">Log In</button>
+            <button class="nav-btn" data-target="register">Register</button>
+        </nav>
+        <div class="nav-actions">
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                🌓
+            </button>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Home Section -->
+        <section id="home" class="tab-pane active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>Power Up Your <span class="highlight">Gaming</span> Experience</h1>
+                    <p>Welcome to Nexus Gaming. We provide the highest tier pre-built gaming rigs, blazing-fast laptops,
+                        and precision accessories to give you the competitive edge. Experience top-notch performance
+                        without the hassle of building from scratch.</p>
+                    <button class="cta-btn nav-btn" data-target="products">Shop Now</button>
+                </div>
+            </div>
+
+            <div class="home-showcase">
+                <div class="showcase-card">
+                    <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=500&q=80"
+                        alt="Gaming PC">
+                    <h3>Elite Rigs</h3>
+                </div>
+                <div class="showcase-card">
+                    <img src="https://images.unsplash.com/photo-1592840496694-26d035b52b48?auto=format&fit=crop&w=500&q=80"
+                        alt="Game Pad">
+                    <h3>Pro Accessories</h3>
+                </div>
+                <div class="showcase-card">
+                    <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=500&q=80"
+                        alt="Gaming Laptop">
+                    <h3>Mobile Power</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="tab-pane">
+            <div class="section-header">
+                <h2>Our <span class="highlight">Armory</span></h2>
+                <p>Browse our categories below and gear up.</p>
+            </div>
+
+            <div class="category">
+                <h3>Pre-Built Gaming PCs</h3>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=500&q=80"
+                            alt="Apex Rig">
+                        <div class="product-info">
+                            <h4>Apex Predator Rig</h4>
+                            <p>$1,499.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=500&q=80"
+                            alt="Nova PC">
+                        <div class="product-info">
+                            <h4>Nova Striker</h4>
+                            <p>$2,199.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=500&q=80"
+                            alt="Titan X">
+                        <div class="product-info">
+                            <h4>Titan X Build</h4>
+                            <p>$2,599.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1605648916361-9bc12ad6a569?auto=format&fit=crop&w=500&q=80"
+                            alt="Aegis Mini">
+                        <div class="product-info">
+                            <h4>Aegis Mini Tower</h4>
+                            <p>$1,199.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&w=500&q=80"
+                            alt="Cyber Stealth">
+                        <div class="product-info">
+                            <h4>Cyber Stealth</h4>
+                            <p>$1,899.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&fit=crop&w=500&q=80"
+                            alt="Omni Core">
+                        <div class="product-info">
+                            <h4>Omni Core</h4>
+                            <p>$3,499.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category">
+                <h3>Gaming Laptops</h3>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=500&q=80"
+                            alt="Laptop Pro">
+                        <div class="product-info">
+                            <h4>Phantom Blade 15"</h4>
+                            <p>$1,299.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&w=500&q=80"
+                            alt="Nitro 17">
+                        <div class="product-info">
+                            <h4>Nitro 17" Beast</h4>
+                            <p>$1,699.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=500&q=80"
+                            alt="Spectre Stealth">
+                        <div class="product-info">
+                            <h4>Spectre Stealth</h4>
+                            <p>$2,099.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&w=500&q=80"
+                            alt="Strix Flow">
+                        <div class="product-info">
+                            <h4>Strix Flow x14</h4>
+                            <p>$1,499.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category">
+                <h3>Accessories</h3>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=500&q=80"
+                            alt="Gaming Mouse">
+                        <div class="product-info">
+                            <h4>Precision Mouse X</h4>
+                            <p>$79.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://png.pngtree.com/png-vector/20241211/ourmid/pngtree-vibrant-rgb-keyboard-design-png-image_14699987.png"
+                            alt="Mechanical Keyboard">
+                        <div class="product-info">
+                            <h4>Tac-Strike Keyboard</h4>
+                            <p>$129.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&w=500&q=80"
+                            alt="Gaming Headset">
+                        <div class="product-info">
+                            <h4>Echo Surround Headset</h4>
+                            <p>$99.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://png.pngtree.com/png-vector/20240822/ourmid/pngtree-usb-wired-microphone-png-image_13582367.png"
+                            alt="Streaming Mic">
+                        <div class="product-info">
+                            <h4>Studio Streaming Mic</h4>
+                            <p>$149.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://png.pngtree.com/png-vector/20250106/ourlarge/pngtree-futuristic-rgb-gaming-desk-setup-with-led-accents-png-image_15074202.png"
+                            alt="RGB Mousepad">
+                        <div class="product-info">
+                            <h4>Lumina RGB Desk Mat</h4>
+                            <p>$39.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1552831388-6a0b3575b32a?auto=format&fit=crop&w=500&q=80"
+                            alt="Gaming Chair">
+                        <div class="product-info">
+                            <h4>Ergo Command Chair</h4>
+                            <p>$299.99</p>
+                            <button class="buy-btn">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Log In Section -->
+        <section id="login" class="tab-pane">
+            <div class="auth-box">
+                <h2>Welcome <span class="highlight">Back</span></h2>
+                <p>Log in to access your orders and settings.</p>
+                <!-- <form id="login-form">
+                    <div class="input-group">
+                        <label for="login-email">Email Address</label>
+                        <input type="email" id="login-email" required placeholder="player@nexus.com">
+                    </div>
+                    <div class="input-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" required placeholder="••••••••">
+                    </div>
+                    <button type="submit" class="auth-btn">Log In</button>
+                    <p class="auth-switch">Don't have an account? <a href="#" class="switch-link" data-target="register">Register</a></p>
+                </form> -->
+                <form id="login-form" method="POST" action="login.php">
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <input type="email" name="email" required placeholder="player@nexus.com">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" name="password" required placeholder="••••••••">
+                    </div>
+
+                    <button type="submit" class="auth-btn">Log In</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Register Section -->
+        <section id="register" class="tab-pane">
+            <div class="auth-box">
+                <h2>Join the <span class="highlight">Nexus</span></h2>
+                <p>Create an account for exclusive deals and drops.</p>
+                <form id="register-form">
+                    <div class="input-group">
+                        <label for="reg-name">Full Name</label>
+                        <input type="text" id="reg-name" required placeholder="John Doe">
+                    </div>
+                    <div class="input-group">
+                        <label for="reg-email">Email Address</label>
+                        <input type="email" id="reg-email" required placeholder="player@nexus.com">
+                    </div>
+                    <div class="input-group">
+                        <label for="reg-password">Password</label>
+                        <input type="password" id="reg-password" required placeholder="••••••••">
+                    </div>
+                    <button type="submit" class="auth-btn">Create Account</button>
+                    <p class="auth-switch">Already have an account? <a href="#" class="switch-link"
+                            data-target="login">Log In</a></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
